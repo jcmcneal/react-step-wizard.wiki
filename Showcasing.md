@@ -1,1 +1,0 @@
-If you've made something you're proud of with the `react-step-wizard` and want to showcase it to the world, comment with a link to your project and I'll showcase it in the README!
